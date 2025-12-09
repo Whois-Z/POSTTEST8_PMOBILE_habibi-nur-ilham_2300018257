@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "419761165206",
+    "firebase_url": "https://prak8pmobile-257-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prak8pmobile-257",
+    "storage_bucket": "prak8pmobile-257.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419761165206:android:5279b954256064ad2143b7",
+        "android_client_info": {
+          "package_name": "com.habibi.a257_postpert8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb1qU-QgG-mDCFDtPgTVei6ibGZ4b0j-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419761165206:android:6f20477591b4836a2143b7",
+        "android_client_info": {
+          "package_name": "com.habibi.prak257_pert8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb1qU-QgG-mDCFDtPgTVei6ibGZ4b0j-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
